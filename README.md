@@ -1,0 +1,1 @@
+This repository features a data-driven classification model that categorizes national AI governance frameworks. By leveraging clustering and decision tree techniques, the project maps out global AI maturity archetypes (such as Supportive Adopters) based on specific policy and infrastructure metrics.
